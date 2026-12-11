@@ -83,7 +83,7 @@ function renderMovies(isLoadMore = false) {
         setTimeout(() => {
             skeletonLoader.classList.add('d-none');
             displayMovieCards();
-        }, 800); 
+        }, 1500); 
     } else {
         displayMovieCards();
     }
