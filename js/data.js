@@ -23,7 +23,7 @@
       rating: 9.0,
       duration: "2h 32m",
       poster: "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
-      backdrop: "https://image.tmdb.org/t/p/original/hqkIcbrOHL86UncnHIsHVcVmzue.jpg",
+      backdrop: "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
       description: "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
       director: "Christopher Nolan",
       cast: "Christian Bale, Heath Ledger, Aaron Eckhart"
@@ -133,19 +133,6 @@
       cast: "Robert Downey Jr., Chris Evans, Mark Ruffalo"
     },
     {
-      id: 11,
-      title: "The Wolf of Wall Street",
-      year: 2013,
-      genre: "comedy",
-      rating: 8.2,
-      duration: "3h",
-      poster: "https://image.tmdb.org/t/p/w500/34m2tygAYBGqA9MXKhRDtzYd4US.jpg",
-      backdrop: "https://image.tmdb.org/t/p/original/cWUOv3H7YFwvKeaQhoAQTLLpo9Z.jpg",
-      description: "Based on the true story of Jordan Belfort, from his rise to a wealthy stock-broker living the high life to his fall involving crime and corruption.",
-      director: "Martin Scorsese",
-      cast: "Leonardo DiCaprio, Jonah Hill, Margot Robbie"
-    },
-    {
       id: 12,
       title: "Deadpool",
       year: 2016,
@@ -153,9 +140,9 @@
       rating: 8.0,
       duration: "1h 48m",
       poster: "https://image.tmdb.org/t/p/w500/fSRb7vyIP8rQpL0I47P3qUsEKX3.jpg",
-      backdrop: "https://image.tmdb.org/t/p/original/en3GsoPZ1Q8bE7R8z9nQ6v7E6v7.jpg",
+      backdrop: "https://image.tmdb.org/t/p/w500/fSRb7vyIP8rQpL0I47P3qUsEKX3.jpg",
       description: "A wisecracking mercenary gets experimented on and becomes immortal but ugly, and sets out to track down the man who ruined his looks.",
       director: "Tim Miller",
       cast: "Ryan Reynolds, Morena Baccarin, T.J. Miller"
     }
-  ];
+];

@@ -2,15 +2,13 @@
    CineVerse Design System & Custom CSS
    ========================================= */
 
-/* ---------- 1. Color Variables & Themes ---------- */
-:root {
-    /* Light Theme (Default) */
+   :root {
     --bg-color: #f8f9fa;
     --surface-color: #ffffff;
     --text-primary: #111111;
     --text-secondary: #6c757d;
     --border-color: #e9ecef;
-    --accent-color: #e50914; /* Netflix-like Red */
+    --accent-color: #e50914;
     --accent-hover: #b80710;
     --navbar-bg: rgba(255, 255, 255, 0.95);
     --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
@@ -19,7 +17,6 @@
     --skeleton-shine: #f5f5f5;
   }
   
-  /* Dark Theme Overrides */
   [data-theme="dark"] {
     --bg-color: #0f1014;
     --surface-color: #1a1c23;
@@ -35,7 +32,6 @@
     --skeleton-shine: #3a3d46;
   }
   
-  /* ---------- 2. Global Styles ---------- */
   body {
     background-color: var(--bg-color);
     color: var(--text-primary);
@@ -47,7 +43,6 @@
   .text-accent { color: var(--accent-color) !important; }
   .text-muted-custom { color: var(--text-secondary) !important; }
   
-  /* ---------- 3. Navbar ---------- */
   .app-navbar {
     background-color: var(--navbar-bg);
     backdrop-filter: blur(10px);
@@ -83,11 +78,8 @@
     justify-content: center;
     transition: all 0.2s ease;
   }
-  .btn-icon:hover {
-    background-color: var(--border-color);
-  }
+  .btn-icon:hover { background-color: var(--border-color); }
   
-  /* Watchlist button specific fix */
   #watchlist-toggle-btn {
     display: inline-flex !important;
     align-items: center;
@@ -99,7 +91,6 @@
     padding: 0.25em 0.4em;
   }
   
-  /* ---------- 4. Hero Section ---------- */
   .app-hero {
     padding: 6rem 0;
     background-color: var(--surface-color);
@@ -145,7 +136,6 @@
     color: var(--text-primary);
   }
   
-  /* ---------- 5. Buttons ---------- */
   .btn-primary-action {
     background-color: var(--accent-color);
     color: #ffffff;
@@ -175,7 +165,6 @@
     color: var(--accent-color);
   }
   
-  /* ---------- 6. Filters & Sorting ---------- */
   .section-heading {
     font-weight: 800;
     letter-spacing: -0.5px;
@@ -194,7 +183,6 @@
     box-shadow: 0 0 0 0.25rem rgba(229, 9, 20, 0.25);
   }
   
-  /* ---------- 7. Movie Cards ---------- */
   .movie-card {
     background-color: var(--surface-color);
     border: 1px solid var(--border-color);
@@ -206,10 +194,13 @@
     display: flex;
     flex-direction: column;
   }
-  
   .movie-card:hover {
     transform: translateY(-8px);
     box-shadow: var(--shadow-hover);
+  }
+  .movie-card:focus {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 2px;
   }
   
   .movie-poster-wrap {
@@ -217,14 +208,12 @@
     overflow: hidden;
     aspect-ratio: 2 / 3;
   }
-  
   .movie-poster {
     width: 100%;
     height: 100%;
     object-fit: cover;
     transition: transform 0.5s ease;
   }
-  
   .movie-card:hover .movie-poster {
     transform: scale(1.05);
   }
@@ -268,7 +257,6 @@
     margin-top: auto;
   }
   
-  /* ---------- 8. Skeleton Loader ---------- */
   .skeleton-card {
     background-color: var(--surface-color);
     border: 1px solid var(--border-color);
@@ -276,7 +264,6 @@
     padding: 0;
     overflow: hidden;
   }
-  
   .skeleton-img {
     width: 100%;
     aspect-ratio: 2 / 3;
@@ -284,7 +271,6 @@
     position: relative;
     overflow: hidden;
   }
-  
   .skeleton-text {
     height: 20px;
     background-color: var(--skeleton-bg);
@@ -295,7 +281,6 @@
   }
   .skeleton-short { width: 50%; }
   
-  /* Shimmer Animation */
   .skeleton-img::after, .skeleton-text::after {
     content: "";
     position: absolute;
@@ -304,12 +289,10 @@
     background-image: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.05) 20%, rgba(255, 255, 255, 0.1) 60%, rgba(255, 255, 255, 0) 100%);
     animation: shimmer 2s infinite;
   }
-  
   @keyframes shimmer {
     100% { transform: translateX(100%); }
   }
   
-  /* ---------- 9. Modal ---------- */
   .app-modal-content {
     background-color: var(--surface-color);
     color: var(--text-primary);
@@ -326,8 +309,10 @@
     background-color: rgba(0,0,0,0.5);
     border-radius: 50%;
     padding: 10px;
-    filter: invert(1);
     opacity: 1;
+  }
+  [data-theme="dark"] .app-modal-close {
+    filter: invert(1);
   }
   
   .modal-backdrop.show {
@@ -340,7 +325,6 @@
   .nav-tabs .nav-link:hover { color: var(--text-primary); }
   .nav-tabs .nav-link.active { color: var(--accent-color); background: transparent; border-bottom: 3px solid var(--accent-color); }
   
-  /* ---------- 10. Watchlist Drawer ---------- */
   #watchlist-drawer { width: 350px !important; }
   
   #watchlist-items-container .movie-card {
@@ -356,13 +340,11 @@
     height: auto;
     cursor: default;
   }
-  
   #watchlist-items-container .movie-card:hover {
     transform: translateY(0);
     box-shadow: var(--shadow-sm);
     border-color: var(--text-secondary);
   }
-  
   #watchlist-items-container .movie-poster {
     width: 50px !important;
     height: 75px !important;
@@ -375,7 +357,6 @@
   .watchlist-info h6 { margin: 0 0 4px 0; font-weight: 700; font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .watchlist-info small { color: var(--text-secondary); font-size: 0.75rem; }
   
-  /* ---------- 11. Utilities ---------- */
   .empty-icon { font-size: 4rem; color: var(--text-secondary); opacity: 0.5; }
   
   .app-alert-bar {
@@ -386,22 +367,8 @@
     z-index: 1050;
     position: relative;
   }
-
-  /* ---------- 12. Footer ---------- */
-.app-footer {
-    background-color: var(--surface-color);
-    border-top: 1px solid var(--border-color);
-  }
-  .social-link {
-    transition: color 0.2s ease, transform 0.2s ease;
-  }
-  .social-link:hover {
-    color: var(--accent-color) !important;
-    transform: translateY(-3px);
-  }
   
-  /* ---------- 12. Footer ---------- */
-.app-footer {
+  .app-footer {
     border-top: 1px solid var(--border-color);
     background-color: var(--surface-color);
   }
@@ -410,8 +377,24 @@
     transition: color 0.2s ease, transform 0.2s ease;
     display: inline-block;
   }
-  
   .social-link:hover {
     color: var(--accent-color) !important;
     transform: translateY(-3px);
+  }
+  
+  /* Dark-mode table fix */
+  [data-theme="dark"] .table {
+    --bs-table-bg: var(--surface-color);
+    --bs-table-color: var(--text-primary);
+    --bs-table-hover-bg: #22252e;
+    --bs-table-border-color: var(--border-color);
+  }
+  [data-theme="dark"] .btn-outline-action {
+    border-color: currentColor;
+  }
+  
+  /* Sticky navbar anchor offset */
+  #movie-section,
+  #about-section {
+    scroll-margin-top: 90px;
   }
