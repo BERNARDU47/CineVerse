@@ -3,7 +3,7 @@
 A modern, fully responsive movie catalog web application built with Vanilla JavaScript and Bootstrap 5. 
 It allows users to explore a curated collection of movies, filter and sort them, and save their favorites to a persistent Watchlist.
 
-🔗 **[Live Demo (GitHub Pages)](https://fannas47.github.io/CineVerse/)**
+🔗 **[Live Demo (GitHub Pages)](https://bernardu47.github.io/CineVerse/)**
 
 ---
 
